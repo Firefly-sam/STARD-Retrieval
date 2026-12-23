@@ -1,0 +1,4 @@
+# Keep the reviewed manifest byte-identical on Windows and Unix.
+* text=auto eol=lf
+inputs/paired_training_manifest_47.json -text
+*.lock.txt -text whitespace=cr-at-eol

@@ -1,0 +1,24 @@
+{
+  "dataset_commit": "bae10e1f358685446c3af4b15e7b94724f83bc9e",
+  "raw": {
+    "data/corpus.jsonl": "15c77a1333d947ec88cf4cb4c99d70dafd946ec91d35f2bbc77824817c7f7fa4",
+    "data/example/cn_stopwords.txt": "5c8d5dd24906615de61ae4056f9261b6fb9f42f58bc75f442fe1032b511dc04b",
+    "data/example/corpus.tsv": "c10bdaab09d291da020bb15b52d4c4a84044769e415740d682d61283c0ade41f",
+    "data/example/dev.query.txt": "590e207b804c2829504040f14d7b4c19a64ba78e5f9e91f904fa2755d1ab47c4",
+    "data/example/qrels.dev.tsv": "3f2cab03a9672b3f1179d7452819a985404a2cafb264f2cf6e4d0b1744b94ba2",
+    "data/example/qrels.train.tsv": "f8fe6531287326d06ef541a0e02f16fd59ccf324ce736537aeb9b5208c8a9fc9",
+    "data/example/train.negatives.tsv": "ec123ae37ac6e66e12037564b6771a6e43d1873daa6b857615491bf742b4dab6",
+    "data/example/train.query.txt": "78584b536fcd975dd23827cf0b9b81dbadba08cfb20244fd369adb7b540a987c",
+    "data/queries.json": "e64dcdbda5d2b734a7242253620dcf5e8325a3d726f0ca0a86e9b3664b8ba644",
+    "LICENSE": "6391f9ffd23b2b0c52fc5e242218b0352dd944134c35439a3563762431393742"
+  },
+  "model_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "model": {
+    "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+    "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+    "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  }
+}

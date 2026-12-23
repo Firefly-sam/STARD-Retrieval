@@ -1,0 +1,34 @@
+# Local inputs and generated outputs
+/raw/
+/models/
+/results/
+/outputs/
+/work/
+/data_audit.json
+/near_duplicates.json
+/splits.json
+/gpu_smoke.json
+/report/main_rows.tex
+*.safetensors
+*.pt
+*.bin
+*.npy
+*.npz
+*.pdf
+*.pptx
+*.zip
+
+# Development files
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

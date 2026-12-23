@@ -1,0 +1,28 @@
+# Windows x86-64, Python 3.11
+# CUDA 12.8 PyTorch wheel pinned by SHA-256
+# packaging==26.3 is supplied by conda-win-64.lock.txt
+certifi==2026.10.23
+charset-normalizer==3.5.2
+colorama==0.4.6
+filelock==4.2.10
+fsspec==2026.9.0
+huggingface_hub==0.36.2
+idna==3.20
+jieba @ https://files.pythonhosted.org/packages/c6/cb/18eeb235f833b726522d7ebed54f2278ce28ba9438e3135ab0278d9792a2/jieba-0.42.1.tar.gz#sha256=055ca12f62674fafed09427f176506079bc135638a14e23e25be909131928db2
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+mpmath==1.3.0
+networkx==3.6.1
+numpy==2.4.6
+PyYAML==6.0.3
+rank-bm25==0.2.2
+regex==2026.11.9
+requests==2.34.2
+safetensors==0.8.0
+sympy==1.14.0
+tokenizers==0.22.2
+torch @ https://download-r2.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp311-cp311-win_amd64.whl#sha256=3523fda6e2cfab2b04ae09b1424681358e508bb3faa11ceb67004113d5e7acad
+tqdm==4.70.1
+transformers==4.57.6
+typing_extensions==4.16.0
+urllib3==2.8.0
